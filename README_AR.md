@@ -47,6 +47,12 @@
 
 ---
 
+### لقطات شاشة (Screenshots)
+
+![Resize](./SmartContextMenu/Images/SmartContextMenuAr1.png)
+![Alignment](./SmartContextMenu/Images/SmartContextMenuAr2.png)
+![System Menu](./SmartContextMenu/Images/SmartContextMenuAr3.png)
+
 ### واجهة سطر الأوامر (CLI)
 
 ```bash
